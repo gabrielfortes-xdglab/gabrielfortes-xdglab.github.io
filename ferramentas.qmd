@@ -52,35 +52,17 @@ pagetitle: "Ferramentas — xdG:Lab"
   </div>
   <div class="tool-card">
     <div class="tool-shot">
-      <div class="fallback">TCC</div>
-      <iframe src="https://gabrielfortes-xdglab.github.io/tcc-cognitivo-comportamental/" title="Pré-visualização das Ferramentas de TCC" loading="lazy" scrolling="no"></iframe>
+      <div class="fallback">ESTÁGIO</div>
+      <iframe src="https://gabrielfortes-xdglab.github.io/formacao-estagio/" title="Pré-visualização da Formação de Estágio" loading="lazy" scrolling="no"></iframe>
     </div>
     <div class="tool-body">
       <div class="tool-meta">Estagiários <span class="dot">/</span> Português <span class="dot">/</span> No ar</div>
-      <h3>Ferramentas de TCC</h3>
-      <p>Hub de recursos de consulta para estagiários em Terapia Cognitivo-Comportamental: guia de distorções cognitivas e construtor de mapa cognitivo (conceituação de caso, modelo Beck), com PDF exportável. Mais módulos em desenvolvimento.</p>
+      <h3>Formação de Estágio</h3>
+      <p>Ferramentas para o estágio supervisionado em Psicologia, em duas áreas. Terapia Cognitivo-Comportamental: distorções cognitivas, mapa cognitivo e diátese e estresse. Avaliação Psicológica: glossário psicométrico e interpretação de escores.</p>
       <div class="tool-foot">
-        <a class="tool-cta" href="https://gabrielfortes-xdglab.github.io/tcc-cognitivo-comportamental/" target="_blank">Abrir ferramenta</a>
+        <a class="tool-cta" href="https://gabrielfortes-xdglab.github.io/formacao-estagio/" target="_blank">Abrir ferramenta</a>
         <div class="qr">
-          <img src="https://api.qrserver.com/v1/create-qr-code/?size=130x130&margin=0&data=https://gabrielfortes-xdglab.github.io/tcc-cognitivo-comportamental/" alt="QR code da ferramenta">
-          <span>aponte a câmera</span>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="tool-card">
-    <div class="tool-shot">
-      <div class="fallback">AP</div>
-      <iframe src="https://gabrielfortes-xdglab.github.io/avaliacao-psicologica/" title="Pré-visualização das Ferramentas de Avaliação Psicológica" loading="lazy" scrolling="no"></iframe>
-    </div>
-    <div class="tool-body">
-      <div class="tool-meta">Estagiários <span class="dot">/</span> Português <span class="dot">/</span> No ar</div>
-      <h3>Ferramentas de Avaliação Psicológica</h3>
-      <p>Hub de estudo e treino para estagiários em Avaliação Psicológica: glossário psicométrico e exercícios de interpretação de escores com perfis fictícios e comentário por alternativa. Simuladores e estudos de caso em desenvolvimento.</p>
-      <div class="tool-foot">
-        <a class="tool-cta" href="https://gabrielfortes-xdglab.github.io/avaliacao-psicologica/" target="_blank">Abrir ferramenta</a>
-        <div class="qr">
-          <img src="https://api.qrserver.com/v1/create-qr-code/?size=130x130&margin=0&data=https://gabrielfortes-xdglab.github.io/avaliacao-psicologica/" alt="QR code da ferramenta">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=130x130&margin=0&data=https://gabrielfortes-xdglab.github.io/formacao-estagio/" alt="QR code da ferramenta">
           <span>aponte a câmera</span>
         </div>
       </div>
