@@ -4,6 +4,7 @@ project:
   resources:
     - jogos/
     - apresentacoes/
+    - paineis/
 
 website:
   title: "xdG:Lab"

@@ -140,6 +140,24 @@ pagetitle: "Ferramentas — xdG:Lab"
       </div>
     </div>
   </div>
+  <div class="tool-card">
+    <div class="tool-shot">
+      <div class="fallback">AL</div>
+      <iframe src="https://gabrielfortes-xdglab.github.io/paineis/pense-alagoas/" title="Pré-visualização do painel Estudantes de Alagoas em números" loading="lazy" scrolling="no"></iframe>
+    </div>
+    <div class="tool-body">
+      <div class="tool-meta">Gestão, escolas e público geral <span class="dot">/</span> Português <span class="dot">/</span> No ar</div>
+      <h3>Estudantes de Alagoas em números</h3>
+      <p>Painel da Pesquisa Nacional de Saúde do Escolar (PeNSE 2024, IBGE) com as 250 perguntas dos 19 temas, para estudantes de 13 a 17 anos. Mostra Alagoas ao lado do Nordeste e do Brasil, com recortes por sexo, rede, idade e cor/raça (os dois últimos calculados dos microdados e conferidos com os valores oficiais). Cada número pode ser lido em percentual, "em cada 10", número estimado de estudantes ou diferença para o Brasil; uma segunda aba compara os 27 estados.</p>
+      <div class="tool-foot">
+        <a class="tool-cta" href="https://gabrielfortes-xdglab.github.io/paineis/pense-alagoas/" target="_blank">Abrir painel</a>
+        <div class="qr">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=130x130&margin=0&data=https://gabrielfortes-xdglab.github.io/paineis/pense-alagoas/" alt="QR code do painel">
+          <span>aponte a câmera</span>
+        </div>
+      </div>
+    </div>
+  </div>
   <p class="next-note">A lista cresce a cada nova ferramenta publicada.</p>
 </div>
 ```
