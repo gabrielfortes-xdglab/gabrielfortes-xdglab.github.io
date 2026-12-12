@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Quem aparece no Ideb: escolas indígenas, em área de quilombo e rurais</title>
+<style>
+:root{color-scheme:light;--bg:#f6f5f2;--surface:#fff;--text:#191919;--text2:#5f5f5f;--line:#e2e0da;
+--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--neutro:#c9c7c0}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#121212;--surface:#191919;--text:#efefef;--text2:#a3a3a3;--line:#333;
+--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--neutro:#555}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:920px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:1.7rem;line-height:1.2;margin:0 0 8px}
+h2{font-size:1.2rem;margin:0 0 4px}
+.sub{color:var(--text2);margin:0 0 14px}
+.passo{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text2);margin:0 0 2px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 20px 16px;margin:18px 0}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 4px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.tile b{display:block;font-size:1.9rem;line-height:1.1}
+.tile span{font-size:.85rem;color:var(--text2)}
+.tile i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.ctrl{display:flex;flex-wrap:wrap;gap:14px;margin:10px 0 12px}
+.grp{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.grp button{border:0;background:transparent;color:var(--text);font:inherit;font-size:.86rem;padding:6px 11px;cursor:pointer}
+.grp button+button{border-left:1px solid var(--line)}
+.grp button[aria-pressed=true]{background:var(--text);color:var(--surface)}
+.grp button:focus-visible{outline:2px solid var(--s1);outline-offset:-2px}
+svg{display:block;max-width:100%;height:auto;overflow:visible}
+svg text{fill:var(--text);font-size:13px}
+svg .t2{fill:var(--text2);font-size:12px}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.85rem;margin:2px 0 10px}
+.leg i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.leitura{border-left:3px solid var(--line);padding:2px 0 2px 12px;margin:14px 0 6px;font-size:.95rem}
+.fichas{font-size:.88rem;color:var(--text2);margin:6px 0 0}
+details{margin-top:10px;font-size:.86rem}
+summary{cursor:pointer;color:var(--text2)}
+table{border-collapse:collapse;width:100%;margin-top:8px;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600}
+#tip{position:fixed;pointer-events:none;background:var(--text);color:var(--surface);padding:6px 9px;border-radius:6px;font-size:.82rem;line-height:1.35;max-width:260px;opacity:0;transition:opacity .1s;z-index:9}
+ul.lim{margin:6px 0 0;padding-left:20px;font-size:.93rem}
+ul.lim li{margin:4px 0}
+footer{color:var(--text2);font-size:.82rem;margin-top:20px}
+details>div{overflow-x:auto}
+@media (max-width:640px){.tiles{grid-template-columns:repeat(2,1fr)}main{padding:18px 12px 40px}section{padding:16px 14px 12px}h1{font-size:1.4rem}.grp button{font-size:.8rem;padding:6px 8px}.ctrl{gap:8px}th,td{white-space:nowrap;font-size:.8rem}}
+</style>
+</head>
+<body>
+<main>
+<p class="passo">Revisão de escopo, camada de dados · versão de trabalho</p>
+<h1>Quem aparece no Ideb: escolas indígenas, em área de quilombo e rurais</h1>
+<p class="sub">Os textos da revisão descrevem como essas escolas ficam de fora das avaliações. Este painel coloca números nacionais ao lado do que os textos dizem, com o Censo Escolar e o Ideb por escola (INEP).</p>
+
+<div class="tiles" id="tiles"></div>
+<p class="fichas">Escolas públicas com matrícula no 5º ano que têm Ideb 2025.</p>
+
+<section>
+<p class="passo">1 · O ponto de partida</p>
+<h2>O que os textos da revisão apontam</h2>
+<p class="sub">Número de textos fichados por mecanismo (25 fichas completas; classificação ainda em revisão).</p>
+<div id="c-mec"></div>
+<p class="leitura">Dois mecanismos concentram os textos: a prova não considera a realidade da escola e a escola fica de fora da prova. Os números a seguir tratam do segundo, que é o que os dados públicos permitem medir.</p>
+</section>
+
+<section>
+<p class="passo">2 · O tamanho</p>
+<h2>Quantas escolas têm Ideb em 2025</h2>
+<p class="sub" id="s-cob"></p>
+<div class="ctrl">
+ <div class="grp" data-k="cobSerie"><button data-v="5ano">5º ano</button><button data-v="9ano">9º ano</button></div>
+ <div class="grp" data-k="cobMed"><button data-v="pct_escolas">Escolas com Ideb</button><button data-v="pct_alunos_sem">Alunos em escola sem Ideb</button></div>
+</div>
+<div id="c-cob"></div>
+<p class="leitura">Nas escolas indígenas, cerca de 3 em cada 4 alunos da série estão em escola sem Ideb. Nas rurais e nas que ficam em área de quilombo, cerca de 1 em cada 3 no 5º ano.</p>
+<p class="fichas">Nas fichas: E02, E05 e o texto de Andrade e Rodrigues relatam escolas do campo sem Prova Brasil ou sem Ideb em territórios específicos.</p>
+<details><summary>Ver tabela</summary><div id="t-cob"></div></details>
+</section>
+
+<section>
+<p class="passo">3 · O motivo</p>
+<h2>Por que as escolas ficam sem Ideb</h2>
+<p class="sub">Situação de cada escola em 2025, reconstruída com as regras do Saeb aplicadas ao Censo. O INEP não publica o motivo por escola.</p>
+<div class="ctrl"><div class="grp" data-k="motSerie"><button data-v="5ano">5º ano</button><button data-v="9ano">9º ano</button></div></div>
+<div class="leg" id="l-mot"></div>
+<div id="c-mot"></div>
+<p class="leitura">O tamanho é o principal motivo no 5º ano: cerca de metade das escolas indígenas, rurais e em área de quilombo tem menos de 10 alunos na série. Depois vêm as turmas multisseriadas, que passam a ser o principal motivo no 9º ano das escolas indígenas.</p>
+<p class="fichas">Nas fichas: E03, E06 e E56 falam do mínimo de 20 alunos, que valia até 2015. E08 fala do mínimo de 10 e das multisseriadas, regra atual.</p>
+<details><summary>Ver tabela</summary><div id="t-mot"></div></details>
+</section>
+
+<section>
+<p class="passo">4 · A língua</p>
+<h2>Escolas indígenas com Ideb, conforme a língua de ensino</h2>
+<p class="sub" id="s-lin"></p>
+<div class="ctrl"><div class="grp" data-k="linSerie"><button data-v="5ano">5º ano</button><button data-v="9ano">9º ano</button></div></div>
+<div id="c-lin"></div>
+<p class="leitura">As escolas que ensinam só em língua indígena são poucas e nenhuma tem Ideb, como a regra prevê. Mas entre as que ensinam só em português a cobertura também é baixa. Os dados sugerem que, para a maioria das escolas indígenas, a ausência vem antes do tamanho e da multisseriação.</p>
+<p class="fichas">Nas fichas: E09, E11, E15 e E42 discutem língua e participação das escolas indígenas.</p>
+<details><summary>Ver tabela</summary><div id="t-lin"></div></details>
+</section>
+
+<section>
+<p class="passo">5 · O tempo</p>
+<h2>A cobertura do Ideb de 2007 a 2025</h2>
+<p class="sub" id="s-ser"></p>
+<div class="ctrl">
+ <div class="grp" data-k="serEtapa"><button data-v="AI">Anos iniciais</button><button data-v="AF">Anos finais</button></div>
+ <div class="grp" data-k="serMed"><button data-v="pct_escolas">% com Ideb</button><button data-v="escolas">Nº de escolas</button><button data-v="com_ideb">Nº com Ideb</button><button data-v="pct_alunos_sem">% alunos sem Ideb</button></div>
+</div>
+<div class="leg" id="l-ser"></div>
+<div id="c-ser"></div>
+<p class="leitura">Nas escolas rurais, a proporção com Ideb cresce ao longo do período. Vale olhar também o número de escolas: ele cai pela metade, enquanto o número de escolas com Ideb muda pouco depois de 2017, quando o mínimo passou de 20 para 10 alunos. Nas indígenas, a rede cresce e a cobertura fica abaixo de 8% em todos os anos.</p>
+<p class="fichas">Base desta seção: escolas com matrícula na etapa (o Censo só traz matrícula por série a partir de 2023), por isso os percentuais são um pouco menores que os da seção 2. Em 2021 há queda em todos os grupos (pandemia).</p>
+<details><summary>Ver tabela</summary><div id="t-ser"></div></details>
+</section>
+
+<section>
+<p class="passo">6 · As escolas, uma a uma</p>
+<h2>Onde estão em 2025 as escolas que ofertavam anos iniciais em 2009</h2>
+<p class="sub">Cada escola de 2009 foi procurada pelo código no Censo de 2025.</p>
+<div class="ctrl"><div class="grp" data-k="traVis"><button data-v="grupo">Por grupo</button><button data-v="ideb">Rurais: tinham Ideb em 2009?</button><button data-v="tamanho">Rurais: por tamanho em 2009</button></div></div>
+<div class="leg" id="l-tra"></div>
+<div id="c-tra"></div>
+<p class="leitura">Das escolas rurais que não tinham Ideb em 2009, cerca de metade está paralisada, extinta ou não consta mais no Censo, e perto de 8% passaram a ter Ideb. As escolas indígenas, em sua maioria, seguem funcionando e sem Ideb.</p>
+<p class="fichas">O Censo não informa para onde foram os alunos. Não dá para separar fechamento, nucleação em escola maior e queda da população rural em idade escolar.</p>
+<details><summary>Ver tabela</summary><div id="t-tra"></div></details>
+</section>
+
+<section>
+<p class="passo">7 · Cuidados de leitura</p>
+<h2>O que estes números não dizem</h2>
+<ul class="lim">
+<li>Só as escolas indígenas são identificadas por modalidade no Censo. "Em área de quilombo" e "rurais" são localização: o Censo não registra se a escola é quilombola ou do campo.</li>
+<li>O motivo da ausência é uma reconstrução. Participação abaixo de 80% e multisseriação parcial não aparecem nos dados abertos e ficam juntas em "atende ao tamanho, sem resultado".</li>
+<li>Uma escola pequena e multisseriada entra em "multisseriadas". A divisão entre os motivos depende dessa ordem; o total sem Ideb não depende.</li>
+<li>A série começa em 2007 porque o Censo de 2005 não permite identificar a escola. Em 2007 a Prova Brasil quase não alcançava escolas rurais.</li>
+<li>Os números de 2019 e 2021 reproduzem os de Bof e Alves (2023), que fizeram o mesmo cruzamento para rural e urbano. Este painel estende aquele trabalho por grupo de escolas e no tempo.</li>
+</ul>
+</section>
+
+<footer>Fontes: INEP, Censo Escolar 2007 a 2025 e Ideb por escola 2025. Escolas públicas em atividade. Elaboração: Gabriel Fortes, para uma revisão de escopo de iniciação científica (PIBIC/UFAL). Versão de trabalho, sujeita a revisão. Gerado pelos scripts 02 a 05 do projeto.</footer>
+</main>
+<div id="tip" role="status"></div>
+<script>
+const D = {"grupos": ["Indígenas", "Em área de quilombo", "Rurais (demais)", "Urbanas"], "mecanismos": [{"nome": "Escola fica de fora da prova", "n": 8}, {"nome": "Resultado da escola não é divulgado", "n": 3}, {"nome": "Resultados não separam essas escolas", "n": 0}, {"nome": "Prova não considera a realidade da escola", "n": 13}, {"nome": "Questionário não pergunta sobre a modalidade", "n": 0}, {"nome": "Usa os dados sem discutir quem ficou de fora", "n": 0}, {"nome": "Outro", "n": 4}, {"nome": "[fora da lista] Resultados não representam essas escolas", "n": 2}], "cobertura": {"5ano": [{"g": "Indígenas", "escolas": 2925, "com_ideb": 219, "pct_escolas": 7.5, "alunos": 21970, "pct_alunos_sem": 76.3}, {"g": "Em área de quilombo", "escolas": 1882, "com_ideb": 549, "pct_escolas": 29.2, "alunos": 19685, "pct_alunos_sem": 35.1}, {"g": "Rurais (demais)", "escolas": 31077, "com_ideb": 10046, "pct_escolas": 32.3, "alunos": 341826, "pct_alunos_sem": 32.1}, {"g": "Urbanas", "escolas": 33586, "com_ideb": 31640, "pct_escolas": 94.2, "alunos": 1979022, "pct_alunos_sem": 2.5}], "9ano": [{"g": "Indígenas", "escolas": 1823, "com_ideb": 153, "pct_escolas": 8.4, "alunos": 17067, "pct_alunos_sem": 78.0}, {"g": "Em área de quilombo", "escolas": 784, "com_ideb": 454, "pct_escolas": 57.9, "alunos": 15508, "pct_alunos_sem": 17.3}, {"g": "Rurais (demais)", "escolas": 14138, "com_ideb": 7664, "pct_escolas": 54.2, "alunos": 246402, "pct_alunos_sem": 18.8}, {"g": "Urbanas", "escolas": 27216, "com_ideb": 25177, "pct_escolas": 92.5, "alunos": 1924374, "pct_alunos_sem": 4.7}]}, "motivos": {"cats": ["Tem Ideb", "Menos de 10 alunos na série", "Só turmas multisseriadas", "Ensino só em língua indígena", "Atende ao tamanho, sem resultado"], "5ano": [{"g": "Indígenas", "n": [219, 1539, 670, 131, 366]}, {"g": "Em área de quilombo", "n": [549, 895, 310, 0, 128]}, {"g": "Rurais (demais)", "n": [10046, 12848, 6270, 0, 1913]}, {"g": "Urbanas", "n": [31640, 945, 30, 0, 971]}], "9ano": [{"g": "Indígenas", "n": [153, 387, 914, 98, 271]}, {"g": "Em área de quilombo", "n": [454, 141, 157, 0, 32]}, {"g": "Rurais (demais)", "n": [7664, 2448, 3312, 0, 714]}, {"g": "Urbanas", "n": [25177, 529, 180, 0, 1330]}]}, "lingua": {"5ano": [{"g": "Só português", "escolas": 627, "com_ideb": 70}, {"g": "Português e língua indígena", "escolas": 2167, "com_ideb": 149}, {"g": "Só língua indígena", "escolas": 131, "com_ideb": 0}], "9ano": [{"g": "Só português", "escolas": 373, "com_ideb": 47}, {"g": "Português e língua indígena", "escolas": 1352, "com_ideb": 106}, {"g": "Só língua indígena", "escolas": 98, "com_ideb": 0}]}, "serie": {"AI": {"Indígenas": [{"ano": 2007, "escolas": 2447, "com_ideb": 29, "pct_escolas": 1.2, "pct_alunos_sem": 93.0}, {"ano": 2009, "escolas": 2489, "com_ideb": 62, "pct_escolas": 2.5, "pct_alunos_sem": 88.0}, {"ano": 2011, "escolas": 2721, "com_ideb": 139, "pct_escolas": 5.1, "pct_alunos_sem": 75.9}, {"ano": 2013, "escolas": 2907, "com_ideb": 110, "pct_escolas": 3.8, "pct_alunos_sem": 81.9}, {"ano": 2015, "escolas": 2843, "com_ideb": 83, "pct_escolas": 2.9, "pct_alunos_sem": 86.3}, {"ano": 2017, "escolas": 3060, "com_ideb": 115, "pct_escolas": 3.8, "pct_alunos_sem": 87.6}, {"ano": 2019, "escolas": 3073, "com_ideb": 177, "pct_escolas": 5.8, "pct_alunos_sem": 82.0}, {"ano": 2021, "escolas": 3142, "com_ideb": 112, "pct_escolas": 3.6, "pct_alunos_sem": 87.9}, {"ano": 2023, "escolas": 3289, "com_ideb": 194, "pct_escolas": 5.9, "pct_alunos_sem": 79.5}, {"ano": 2025, "escolas": 3371, "com_ideb": 219, "pct_escolas": 6.5, "pct_alunos_sem": 78.4}], "Em área de quilombo": [{"ano": 2007, "escolas": 1129, "com_ideb": 89, "pct_escolas": 7.9, "pct_alunos_sem": 66.0}, {"ano": 2009, "escolas": 1500, "com_ideb": 246, "pct_escolas": 16.4, "pct_alunos_sem": 55.2}, {"ano": 2011, "escolas": 1772, "com_ideb": 242, "pct_escolas": 13.7, "pct_alunos_sem": 62.9}, {"ano": 2013, "escolas": 1967, "com_ideb": 250, "pct_escolas": 12.7, "pct_alunos_sem": 62.2}, {"ano": 2015, "escolas": 2048, "com_ideb": 265, "pct_escolas": 12.9, "pct_alunos_sem": 61.7}, {"ano": 2017, "escolas": 2137, "com_ideb": 469, "pct_escolas": 21.9, "pct_alunos_sem": 51.6}, {"ano": 2019, "escolas": 2169, "com_ideb": 497, "pct_escolas": 22.9, "pct_alunos_sem": 46.6}, {"ano": 2021, "escolas": 2168, "com_ideb": 437, "pct_escolas": 20.2, "pct_alunos_sem": 58.7}, {"ano": 2023, "escolas": 2162, "com_ideb": 509, "pct_escolas": 23.5, "pct_alunos_sem": 46.2}, {"ano": 2025, "escolas": 2207, "com_ideb": 549, "pct_escolas": 24.9, "pct_alunos_sem": 41.9}], "Rurais (demais)": [{"ano": 2007, "escolas": 77460, "com_ideb": 364, "pct_escolas": 0.5, "pct_alunos_sem": 98.3}, {"ano": 2009, "escolas": 71529, "com_ideb": 7950, "pct_escolas": 11.1, "pct_alunos_sem": 63.4}, {"ano": 2011, "escolas": 64502, "com_ideb": 6858, "pct_escolas": 10.6, "pct_alunos_sem": 64.4}, {"ano": 2013, "escolas": 58449, "com_ideb": 6303, "pct_escolas": 10.8, "pct_alunos_sem": 63.6}, {"ano": 2015, "escolas": 52207, "com_ideb": 6203, "pct_escolas": 11.9, "pct_alunos_sem": 61.5}, {"ano": 2017, "escolas": 47713, "com_ideb": 10298, "pct_escolas": 21.6, "pct_alunos_sem": 49.6}, {"ano": 2019, "escolas": 42262, "com_ideb": 10199, "pct_escolas": 24.1, "pct_alunos_sem": 45.5}, {"ano": 2021, "escolas": 40349, "com_ideb": 8245, "pct_escolas": 20.4, "pct_alunos_sem": 56.0}, {"ano": 2023, "escolas": 37910, "com_ideb": 9671, "pct_escolas": 25.5, "pct_alunos_sem": 42.2}, {"ano": 2025, "escolas": 35784, "com_ideb": 10046, "pct_escolas": 28.1, "pct_alunos_sem": 38.1}], "Urbanas": [{"ano": 2007, "escolas": 44250, "com_ideb": 36778, "pct_escolas": 83.1, "pct_alunos_sem": 6.2}, {"ano": 2009, "escolas": 44000, "com_ideb": 35238, "pct_escolas": 80.1, "pct_alunos_sem": 7.5}, {"ano": 2011, "escolas": 42918, "com_ideb": 33142, "pct_escolas": 77.2, "pct_alunos_sem": 9.5}, {"ano": 2013, "escolas": 41422, "com_ideb": 32166, "pct_escolas": 77.7, "pct_alunos_sem": 10.5}, {"ano": 2015, "escolas": 40254, "com_ideb": 31910, "pct_escolas": 79.3, "pct_alunos_sem": 8.7}, {"ano": 2017, "escolas": 39363, "com_ideb": 30633, "pct_escolas": 77.8, "pct_alunos_sem": 14.7}, {"ano": 2019, "escolas": 38251, "com_ideb": 31276, "pct_escolas": 81.8, "pct_alunos_sem": 10.8}, {"ano": 2021, "escolas": 37478, "com_ideb": 23942, "pct_escolas": 63.9, "pct_alunos_sem": 31.8}, {"ano": 2023, "escolas": 36586, "com_ideb": 30921, "pct_escolas": 84.5, "pct_alunos_sem": 8.9}, {"ano": 2025, "escolas": 36239, "com_ideb": 31640, "pct_escolas": 87.3, "pct_alunos_sem": 6.7}]}, "AF": {"Indígenas": [{"ano": 2007, "escolas": 625, "com_ideb": 24, "pct_escolas": 3.8, "pct_alunos_sem": 76.6}, {"ano": 2009, "escolas": 784, "com_ideb": 39, "pct_escolas": 5.0, "pct_alunos_sem": 77.3}, {"ano": 2011, "escolas": 981, "com_ideb": 64, "pct_escolas": 6.5, "pct_alunos_sem": 71.7}, {"ano": 2013, "escolas": 1237, "com_ideb": 55, "pct_escolas": 4.4, "pct_alunos_sem": 80.5}, {"ano": 2015, "escolas": 1365, "com_ideb": 42, "pct_escolas": 3.1, "pct_alunos_sem": 86.1}, {"ano": 2017, "escolas": 1518, "com_ideb": 76, "pct_escolas": 5.0, "pct_alunos_sem": 86.9}, {"ano": 2019, "escolas": 1757, "com_ideb": 122, "pct_escolas": 6.9, "pct_alunos_sem": 79.6}, {"ano": 2021, "escolas": 1862, "com_ideb": 87, "pct_escolas": 4.7, "pct_alunos_sem": 88.5}, {"ano": 2023, "escolas": 2034, "com_ideb": 134, "pct_escolas": 6.6, "pct_alunos_sem": 81.4}, {"ano": 2025, "escolas": 2110, "com_ideb": 153, "pct_escolas": 7.3, "pct_alunos_sem": 78.6}], "Em área de quilombo": [{"ano": 2007, "escolas": 273, "com_ideb": 29, "pct_escolas": 10.6, "pct_alunos_sem": 70.8}, {"ano": 2009, "escolas": 458, "com_ideb": 166, "pct_escolas": 36.2, "pct_alunos_sem": 27.5}, {"ano": 2011, "escolas": 540, "com_ideb": 152, "pct_escolas": 28.1, "pct_alunos_sem": 40.4}, {"ano": 2013, "escolas": 648, "com_ideb": 180, "pct_escolas": 27.8, "pct_alunos_sem": 46.2}, {"ano": 2015, "escolas": 689, "com_ideb": 217, "pct_escolas": 31.5, "pct_alunos_sem": 37.2}, {"ano": 2017, "escolas": 735, "com_ideb": 302, "pct_escolas": 41.1, "pct_alunos_sem": 41.8}, {"ano": 2019, "escolas": 773, "com_ideb": 365, "pct_escolas": 47.2, "pct_alunos_sem": 33.2}, {"ano": 2021, "escolas": 785, "com_ideb": 283, "pct_escolas": 36.1, "pct_alunos_sem": 56.0}, {"ano": 2023, "escolas": 805, "com_ideb": 432, "pct_escolas": 53.7, "pct_alunos_sem": 26.6}, {"ano": 2025, "escolas": 830, "com_ideb": 454, "pct_escolas": 54.7, "pct_alunos_sem": 20.4}], "Rurais (demais)": [{"ano": 2007, "escolas": 16625, "com_ideb": 331, "pct_escolas": 2.0, "pct_alunos_sem": 95.3}, {"ano": 2009, "escolas": 17191, "com_ideb": 5047, "pct_escolas": 29.4, "pct_alunos_sem": 39.1}, {"ano": 2011, "escolas": 17060, "com_ideb": 4728, "pct_escolas": 27.7, "pct_alunos_sem": 43.1}, {"ano": 2013, "escolas": 17205, "com_ideb": 4698, "pct_escolas": 27.3, "pct_alunos_sem": 43.2}, {"ano": 2015, "escolas": 16690, "com_ideb": 4589, "pct_escolas": 27.5, "pct_alunos_sem": 43.2}, {"ano": 2017, "escolas": 16347, "com_ideb": 6519, "pct_escolas": 39.9, "pct_alunos_sem": 41.2}, {"ano": 2019, "escolas": 15683, "com_ideb": 6973, "pct_escolas": 44.5, "pct_alunos_sem": 33.8}, {"ano": 2021, "escolas": 15694, "com_ideb": 5641, "pct_escolas": 35.9, "pct_alunos_sem": 50.1}, {"ano": 2023, "escolas": 15615, "com_ideb": 7403, "pct_escolas": 47.4, "pct_alunos_sem": 27.6}, {"ano": 2025, "escolas": 15296, "com_ideb": 7664, "pct_escolas": 50.1, "pct_alunos_sem": 21.6}], "Urbanas": [{"ano": 2007, "escolas": 31993, "com_ideb": 26765, "pct_escolas": 83.7, "pct_alunos_sem": 5.4}, {"ano": 2009, "escolas": 32071, "com_ideb": 26589, "pct_escolas": 82.9, "pct_alunos_sem": 5.6}, {"ano": 2011, "escolas": 31975, "com_ideb": 25897, "pct_escolas": 81.0, "pct_alunos_sem": 8.1}, {"ano": 2013, "escolas": 31585, "com_ideb": 26057, "pct_escolas": 82.5, "pct_alunos_sem": 7.0}, {"ano": 2015, "escolas": 30897, "com_ideb": 25015, "pct_escolas": 81.0, "pct_alunos_sem": 7.8}, {"ano": 2017, "escolas": 30342, "com_ideb": 18633, "pct_escolas": 61.4, "pct_alunos_sem": 35.2}, {"ano": 2019, "escolas": 29545, "com_ideb": 22258, "pct_escolas": 75.3, "pct_alunos_sem": 18.3}, {"ano": 2021, "escolas": 29079, "com_ideb": 16201, "pct_escolas": 55.7, "pct_alunos_sem": 40.5}, {"ano": 2023, "escolas": 28773, "com_ideb": 23123, "pct_escolas": 80.4, "pct_alunos_sem": 14.0}, {"ano": 2025, "escolas": 28484, "com_ideb": 25177, "pct_escolas": 88.4, "pct_alunos_sem": 6.8}]}}, "trajetoria": {"cats": ["Oferta a etapa, com Ideb", "Oferta a etapa, sem Ideb", "Em atividade, sem anos iniciais", "Paralisada, extinta ou fora do Censo"], "grupo": [{"g": "Indígenas", "n": [162, 1955, 46, 326]}, {"g": "Em área de quilombo", "n": [272, 764, 70, 394]}, {"g": "Rurais (demais)", "n": [9891, 24887, 2692, 34059]}, {"g": "Urbanas", "n": [28068, 3467, 8659, 3806]}], "tamanho": [{"g": "até 19 alunos", "n": [188, 5464, 539, 19229]}, {"g": "20 a 49", "n": [1342, 12147, 1088, 12418]}, {"g": "50 a 99", "n": [3651, 6030, 663, 2071]}, {"g": "100 ou mais", "n": [4710, 1246, 402, 341]}], "ideb": [{"g": "Sem Ideb em 2009", "n": [4825, 23122, 2128, 33504]}, {"g": "Com Ideb em 2009", "n": [5066, 1765, 564, 555]}]}};
+const COR = ["var(--s1)","var(--s2)","var(--s3)","var(--s4)","var(--s5)"];
+const E = {cobSerie:"5ano",cobMed:"pct_escolas",motSerie:"5ano",linSerie:"5ano",serEtapa:"AI",serMed:"pct_escolas",traVis:"grupo"};
+const nf = n => n.toLocaleString("pt-BR");
+const pf = n => n.toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1})+"%";
+const NS = "http://www.w3.org/2000/svg";
+function el(tag, at, txt){const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);if(txt!=null)e.textContent=txt;return e;}
+const tip = document.getElementById("tip");
+function liga(node, html){
+  node.addEventListener("mousemove",ev=>{tip.innerHTML=html;tip.style.opacity=1;
+    const w=tip.offsetWidth;tip.style.left=Math.min(ev.clientX+14,innerWidth-w-8)+"px";tip.style.top=(ev.clientY+14)+"px";});
+  node.addEventListener("mouseleave",()=>tip.style.opacity=0);
+  node.addEventListener("click",ev=>{tip.innerHTML=html;tip.style.opacity=1;const w=tip.offsetWidth;tip.style.left=Math.max(8,Math.min(ev.clientX-w/2,innerWidth-w-8))+"px";tip.style.top=(ev.clientY+16)+"px";ev.stopPropagation();});
+}
+function tabela(id, cab, linhas){
+  document.getElementById(id).innerHTML="<table><thead><tr>"+cab.map(c=>"<th>"+c+"</th>").join("")+"</tr></thead><tbody>"+
+    linhas.map(l=>"<tr>"+l.map(c=>"<td>"+c+"</td>").join("")+"</tr>").join("")+"</tbody></table>";
+}
+function legenda(id, nomes){document.getElementById(id).innerHTML=nomes.map((n,i)=>'<span><i style="background:'+COR[i]+'"></i>'+n+"</span>").join("");}
+
+// barras horizontais simples: rows = [{rot, v, cor, tip, txt}]
+function larg(id){return Math.max(260,Math.min(860,document.getElementById(id).clientWidth||860));}
+function barras(id, rows, max, LAB0=210){
+  const W=larg(id), est=W<520, LAB=est?0:LAB0, H=est?50:34, DY=est?18:0, FOL=est?110:70, svg=el("svg",{viewBox:`0 0 ${W} ${rows.length*H+4}`,width:W,height:rows.length*H+4,role:"img"});
+  const x=v=>(W-LAB-FOL)*v/max;
+  rows.forEach((r,i)=>{
+    const y=i*H+4, g=el("g",{});
+    g.append(est?el("text",{x:0,y:y+13},r.rot):el("text",{x:LAB-10,y:y+17,"text-anchor":"end"},r.rot));
+    g.append(el("rect",{x:LAB,y:y+2+DY,width:W-LAB-FOL,height:22,fill:"transparent"}));
+    g.append(el("rect",{x:LAB,y:y+2+DY,width:Math.max(x(r.v),1),height:22,rx:4,fill:r.cor}));
+    g.append(el("text",{x:LAB+x(r.v)+8,y:y+18+DY,"font-weight":600},est?String(r.txt).split("  ")[0]:r.txt));
+    liga(g,r.tip); svg.append(g);
+  });
+  const c=document.getElementById(id); c.innerHTML=""; c.append(svg);
+}
+// barras empilhadas a 100%: rows=[{g, n:[...]}]
+function pilha(id, rows, cats){
+  const W=larg(id), est=W<520, LAB=est?0:210, H=est?56:40, DY=est?16:0, svg=el("svg",{viewBox:`0 0 ${W} ${rows.length*H+22}`,width:W,height:rows.length*H+22,role:"img"}), L=W-LAB-(est?2:10);
+  rows.forEach((r,i)=>{
+    const y=i*H+2, tot=r.n.reduce((a,b)=>a+b,0); let x0=LAB;
+    svg.append(est?el("text",{x:0,y:y+13},r.g):el("text",{x:LAB-10,y:y+20,"text-anchor":"end"},r.g));
+    r.n.forEach((n,j)=>{
+      const w=L*n/tot; if(w<=0) return;
+      const rc=el("rect",{x:x0+1,y:y+4+DY,width:Math.max(w-2,.5),height:26,rx:3,fill:COR[j]});
+      liga(rc,`<b>${r.g}</b><br>${cats[j]}<br>${nf(n)} escolas (${pf(100*n/tot)})`); svg.append(rc);
+      if(w>34){const t=el("text",{x:x0+w/2,y:y+22+DY,"text-anchor":"middle","font-size":12,"pointer-events":"none",style:"fill:#fff;font-weight:600;paint-order:stroke;stroke:rgba(0,0,0,.35);stroke-width:2px"},Math.round(100*n/tot)+"%");svg.append(t);}
+      x0+=w;
+    });
+  });
+  [0,25,50,75,100].forEach(p=>svg.append(el("text",{x:LAB+L*p/100,y:rows.length*H+16,"text-anchor":p===0&&est?"start":p===100&&est?"end":"middle",class:"t2"},p+"%")));
+  const c=document.getElementById(id); c.innerHTML=""; c.append(svg);
+}
+// linhas: series = [{nome, pts:[{x,y}]}]
+function linhas(id, series, fmt, pctEixo){
+  const W=larg(id), est=W<520, H=est?260:340,ML=est?44:58,MR=est?12:150,MT=14,MB=30, svg=el("svg",{viewBox:`0 0 ${W} ${H}`,width:W,height:H,role:"img"});
+  const anos=series[0].pts.map(p=>p.x), ymax0=Math.max(...series.flatMap(s=>s.pts.map(p=>p.y)));
+  const passo=[1,2,2.5,5,10].map(k=>k*Math.pow(10,Math.floor(Math.log10(ymax0/4)))).find(k=>k*4>=ymax0);
+  const ymax=pctEixo?100:passo*4;
+  const X=a=>ML+(W-ML-MR)*(a-anos[0])/(anos[anos.length-1]-anos[0]), Y=v=>MT+(H-MT-MB)*(1-v/ymax);
+  for(let i=0;i<=4;i++){const v=ymax*i/4;svg.append(el("line",{x1:ML,x2:W-MR,y1:Y(v),y2:Y(v),stroke:"var(--line)"}));
+    svg.append(el("text",{x:ML-8,y:Y(v)+4,"text-anchor":"end",class:"t2"},pctEixo?v+"%":(est&&v>=1000?nf(v/1000)+" mil":nf(Math.round(v)))));}
+  anos.forEach((a,k)=>{if(!est||k%2===1)svg.append(el("text",{x:X(a),y:H-8,"text-anchor":"middle",class:"t2"},a));});
+  // rótulos no fim, afastados entre si
+  const fins=series.map((s,i)=>({i,y:Y(s.pts[s.pts.length-1].y)})).sort((a,b)=>a.y-b.y);
+  for(let k=1;k<fins.length;k++) if(fins[k].y-fins[k-1].y<15) fins[k].y=fins[k-1].y+15;
+  series.forEach((s,i)=>{
+    svg.append(el("path",{d:s.pts.map((p,k)=>(k?"L":"M")+X(p.x)+" "+Y(p.y)).join(" "),fill:"none",stroke:COR[i],"stroke-width":2,"stroke-linejoin":"round"}));
+    s.pts.forEach(p=>svg.append(el("circle",{cx:X(p.x),cy:Y(p.y),r:3.5,fill:COR[i],stroke:"var(--surface)","stroke-width":2})));
+    if(!est)svg.append(el("text",{x:W-MR+10,y:fins.find(f=>f.i===i).y+4},s.nome));
+  });
+  const guia=el("line",{y1:MT,y2:H-MB,stroke:"var(--text2)","stroke-dasharray":"3 3",opacity:0}); svg.append(guia);
+  const alvo=el("rect",{x:ML,y:MT,width:W-ML-MR,height:H-MT-MB,fill:"transparent"}); svg.append(alvo);
+  alvo.addEventListener("mousemove",ev=>{
+    const b=svg.getBoundingClientRect(), px=(ev.clientX-b.left)*W/b.width;
+    const a=anos.reduce((m,v)=>Math.abs(X(v)-px)<Math.abs(X(m)-px)?v:m,anos[0]);
+    guia.setAttribute("x1",X(a));guia.setAttribute("x2",X(a));guia.setAttribute("opacity",1);
+    tip.innerHTML="<b>"+a+"</b><br>"+series.map((s,i)=>'<span style="color:'+COR[i]+'">●</span> '+s.nome+": "+fmt(s.pts.find(p=>p.x===a).y)).join("<br>");
+    tip.style.opacity=1;const w=tip.offsetWidth;tip.style.left=Math.min(ev.clientX+14,innerWidth-w-8)+"px";tip.style.top=(ev.clientY+14)+"px";});
+  alvo.addEventListener("mouseleave",()=>{tip.style.opacity=0;guia.setAttribute("opacity",0);});
+  const c=document.getElementById(id); c.innerHTML=""; c.append(svg);
+}
+
+function desenha(){
+  // faixa de destaque
+  document.getElementById("tiles").innerHTML=D.cobertura["5ano"].map((r,i)=>`<div class="tile"><b>${pf(r.pct_escolas)}</b><span><i style="background:${COR[i]}"></i>${r.g}</span></div>`).join("");
+  // 1 mecanismos
+  const mec=D.mecanismos.filter(m=>m.n>0).map(m=>({...m,nome:m.nome.replace("[fora da lista] ","")})).sort((a,b)=>b.n-a.n);
+  barras("c-mec",mec.map(m=>({rot:m.nome,v:m.n,cor:"var(--neutro)",txt:m.n,tip:"<b>"+m.nome+"</b><br>"+m.n+" textos"})),Math.max(...mec.map(m=>m.n)),330);
+  // 2 cobertura
+  const cs=D.cobertura[E.cobSerie], ano=E.cobSerie==="5ano"?"5º ano":"9º ano", esc=E.cobMed==="pct_escolas";
+  document.getElementById("s-cob").textContent=esc?`Percentual das escolas públicas com matrícula no ${ano} que têm Ideb 2025.`:`Percentual dos alunos do ${ano} que estudam em escola sem Ideb 2025.`;
+  barras("c-cob",cs.map((r,i)=>({rot:r.g,v:r[E.cobMed],cor:COR[i],txt:pf(r[E.cobMed]),
+    tip:`<b>${r.g}</b><br>${nf(r.com_ideb)} de ${nf(r.escolas)} escolas com Ideb<br>${nf(r.alunos)} alunos no ${ano}; ${pf(r.pct_alunos_sem)} em escola sem Ideb`})),100);
+  tabela("t-cob",["Grupo","Escolas","Com Ideb","% com Ideb","Alunos na série","% alunos em escola sem Ideb"],cs.map(r=>[r.g,nf(r.escolas),nf(r.com_ideb),pf(r.pct_escolas),nf(r.alunos),pf(r.pct_alunos_sem)]));
+  // 3 motivos
+  const mt=D.motivos[E.motSerie]; legenda("l-mot",D.motivos.cats); pilha("c-mot",mt,D.motivos.cats);
+  tabela("t-mot",["Grupo",...D.motivos.cats],mt.map(r=>{const t=r.n.reduce((a,b)=>a+b,0);return [r.g,...r.n.map(n=>nf(n)+" ("+pf(100*n/t)+")")];}));
+  // 4 língua
+  const ln=D.lingua[E.linSerie], la=E.linSerie==="5ano"?"5º ano":"9º ano";
+  document.getElementById("s-lin").textContent=`Percentual das escolas indígenas com matrícula no ${la} que têm Ideb 2025.`;
+  barras("c-lin",ln.map(r=>({rot:r.g,v:100*r.com_ideb/r.escolas,cor:COR[0],txt:pf(100*r.com_ideb/r.escolas)+"  ("+nf(r.com_ideb)+" de "+nf(r.escolas)+")",tip:`<b>${r.g}</b><br>${nf(r.com_ideb)} de ${nf(r.escolas)} escolas com Ideb`})),100);
+  tabela("t-lin",["Língua de ensino","Escolas","Com Ideb","% com Ideb"],ln.map(r=>[r.g,nf(r.escolas),nf(r.com_ideb),pf(100*r.com_ideb/r.escolas)]));
+  // 5 série
+  const se=D.serie[E.serEtapa], pc=E.serMed.startsWith("pct"), et=E.serEtapa==="AI"?"anos iniciais":"anos finais";
+  const txt={pct_escolas:`Percentual das escolas públicas com ${et} que têm Ideb, por edição.`,escolas:`Número de escolas públicas em atividade com ${et}.`,com_ideb:`Número de escolas públicas com ${et} que têm Ideb.`,pct_alunos_sem:`Percentual dos alunos dos ${et} que estudam em escola sem Ideb.`};
+  document.getElementById("s-ser").textContent=txt[E.serMed];
+  legenda("l-ser",D.grupos);
+  linhas("c-ser",D.grupos.map(g=>({nome:g,pts:se[g].map(p=>({x:p.ano,y:p[E.serMed]}))})),pc?pf:nf,pc);
+  const anos=se[D.grupos[0]].map(p=>p.ano);
+  tabela("t-ser",["Grupo",...anos],D.grupos.map(g=>[g,...se[g].map(p=>pc?pf(p[E.serMed]):nf(p[E.serMed]))]));
+  // 6 trajetória
+  const tr=D.trajetoria[E.traVis]; legenda("l-tra",D.trajetoria.cats); pilha("c-tra",tr,D.trajetoria.cats);
+  tabela("t-tra",["",...D.trajetoria.cats,"Total"],tr.map(r=>{const t=r.n.reduce((a,b)=>a+b,0);return [r.g,...r.n.map(n=>nf(n)+" ("+pf(100*n/t)+")"),nf(t)];}));
+  // botões
+  document.querySelectorAll(".grp").forEach(g=>g.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",E[g.dataset.k]===b.dataset.v)));
+}
+document.querySelectorAll(".grp button").forEach(b=>b.addEventListener("click",()=>{E[b.parentNode.dataset.k]=b.dataset.v;desenha();}));
+desenha();
+document.addEventListener("click",()=>tip.style.opacity=0);
+let tr0;addEventListener("resize",()=>{clearTimeout(tr0);tr0=setTimeout(desenha,150);});
+</script>
+</body>
+</html>
